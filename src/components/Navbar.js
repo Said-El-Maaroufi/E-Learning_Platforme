@@ -16,7 +16,7 @@ const Navbar = () => {
         
 
         <div>
-          <Link to='/register' className='btn btn-primary'>Get Started</Link>
+          <Link to='/courses' className='btn btn-primary'>Get Started</Link>
         </div>
       </div>
     </header>
